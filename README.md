@@ -37,7 +37,7 @@ uv run --env-file .env main.py input.pdf -o output_folder
 
 ## Installing as a global command
 
-### Windows
+### Windows (not tested)
 
 Add the project folder to PATH ([windows add folder to path](https://stackoverflow.com/questions/44272416/add-a-folder-to-the-path-environment-variable-in-windows-10-with-screenshots))
 
