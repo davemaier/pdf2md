@@ -1,0 +1,9 @@
+[project]
+name = "pdf2md"
+version = "0.1.0"
+description = "Convert PDF files to Markdown using Mistral's OCR API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai>=1.0.0",
+]
